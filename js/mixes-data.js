@@ -44,6 +44,10 @@ window.MIXES = [
     youtube: ['jTCJe7BdZwU'],
     soundcloud: ['https://api.soundcloud.com/tracks/2432229978'] },
 
+  { title: 'Human Music (Episode 3)', artist: 'Jason Clark + Andrew Kambel', type: 'radio', location: 'Radio WORM, Rotterdam', date: '2026-11-19',
+    description: HUMAN_MUSIC_DESCRIPTION,
+    mixcloud: ['/radiowormrotterdam/human-music-w-jason-clark-andrew-kambel-19112026/'] },
+
   { title: 'Human Music (Episode 2)', artist: 'Jason Clark + Andrew Kambel', type: 'radio', location: 'Radio WORM, Rotterdam', date: '2026-10-22',
     description: HUMAN_MUSIC_DESCRIPTION,
     mixcloud: ['/radiowormrotterdam/human-music-w-jason-clark-andrew-kambel-22102026/'] },
